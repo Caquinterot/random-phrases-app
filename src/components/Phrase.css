@@ -1,0 +1,23 @@
+/* Phrase.css */
+
+.phrase {
+  margin-bottom: 20px;
+}
+
+.phrase-text {
+  font-size: 2.2rem;
+  font-family: 'Georgia', serif;
+  color: #222;
+  margin: 0 0 18px 0;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.phrase-author {
+  font-size: 1.2rem;
+  color: #b97b5b;
+  margin: 5px 0 0;
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}

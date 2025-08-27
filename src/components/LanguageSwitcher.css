@@ -1,0 +1,80 @@
+.lang-switcher {
+  position: absolute;
+  top: 24px;
+  right: 32px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+}
+
+.lang-btn {
+  background: linear-gradient(135deg, #FFD1C1 60%, #FF5733 100%);
+  border: 2px solid #f8c6b0;
+  border-radius: 20px;
+  box-shadow: 2px 2px 8px #bbb;
+  width: 80px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 6px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.2s, border 0.2s, right 0.4s cubic-bezier(.4,2,.6,1), left 0.4s cubic-bezier(.4,2,.6,1);
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.lang-btn.active {
+  box-shadow: 2px 2px 12px #aaa;
+  background: linear-gradient(135deg, #FFD1C1 60%, #FF5733 100%);
+  border: 2px solid #FF5733;
+}
+
+.lang-btn .flag {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 1px 1px 4px #bbb;
+  position: absolute;
+  top: 4px;
+  left: 8px;
+  transition: left 0.4s cubic-bezier(.4,2,.6,1), right 0.4s cubic-bezier(.4,2,.6,1);
+}
+
+.lang-btn .lang-label {
+  position: absolute;
+  right: 12px;
+  top: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #222;
+  letter-spacing: 1px;
+  background: transparent;
+}
+
+.lang-btn.to-en .flag.uk {
+  left: 8px;
+}
+
+.lang-btn.to-en .lang-label {
+  right: 12px;
+}
+
+.lang-btn.to-es .flag.es {
+  left: 8px;
+}
+
+.lang-btn.to-es .lang-label {
+  right: 12px;
+}
+
+.flag.es {
+  background: linear-gradient(180deg, #c60b1e 0 33%, #ffc400 33% 66%, #c60b1e 66% 100%);
+}
+
+.flag.uk {
+  background: url('https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg');
+  background-size: cover;
+}
